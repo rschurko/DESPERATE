@@ -1,5 +1,9 @@
 # DEnoising SPEctRA in pyThon with wavElets (DESPERATE)
 
+> **DESPERATE is now maintained at https://github.com/adamaltenhof/DESPERATE**, which runs on
+> current NumPy and Python and includes fixes since this version.
+> Questions, feedback or suggestions: adamaltenhof@gmail.com
+
 DESPERATE is a Python library for processing and denoising NMR spectra
 
 
